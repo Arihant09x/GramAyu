@@ -1,0 +1,23 @@
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python training.py
+python app.py
+deactivate
+
+
+"How to modify ESP8266 code for real sensors?"
+✅ COMPLETE PRODUCTION CODE created with:
+
+DHT11/DHT22 (Temperature)
+MAX30100 (Heart Rate & SpO2)
+Fallback mock data if sensors unavailable
+WiFi auto-reconnect + retry logic
+LED feedback + serial logging
+
+Validation Ranges (Production Standards):
+
+Vital	Min	Max	Critical Range
+Temperature	32°C	42°C	<35 or >41
+SpO2	50%	100%	<90%
+Heart Rate	30 bpm	220 bpm	<40 or >150
